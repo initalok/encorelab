@@ -1,0 +1,65 @@
+{
+  "config": {
+    "store_name": "minmax",
+    "whatsapp_number": "91XXXXXXXXXX",
+    "shipping_note": "Prepaid UPI · Flat ₹65 Pan-India Shipping"
+  },
+  "items": [
+    {
+      "sku": "MM-101",
+      "title": "Uniqlo Heavyweight Oxford Shirt - Blue",
+      "category": "Shirts",
+      "track": "minmax",
+      "status": "available",
+      "p2p_in": 22,
+      "length_in": 29,
+      "condition": "9/10",
+      "price_inr": 699,
+      "photo": "",
+      "purchase_cost_inr": 260,
+      "gst_scheme": "Rule 32(5) Margin Scheme"
+    },
+    {
+      "sku": "MM-102",
+      "title": "Carhartt WIP Chore Jacket - Washed Charcoal",
+      "category": "Jackets",
+      "track": "minmax",
+      "status": "available",
+      "p2p_in": 23.5,
+      "length_in": 28,
+      "condition": "8.5/10",
+      "price_inr": 1899,
+      "photo": "",
+      "purchase_cost_inr": 750,
+      "gst_scheme": "Rule 32(5) Margin Scheme"
+    },
+    {
+      "sku": "MM-103",
+      "title": "Nike Vintage Center Swoosh Tee - Faded Black",
+      "category": "Tees",
+      "track": "minmax",
+      "status": "sold",
+      "p2p_in": 21.5,
+      "length_in": 27.5,
+      "condition": "8/10",
+      "price_inr": 549,
+      "photo": "",
+      "purchase_cost_inr": 200,
+      "gst_scheme": "Rule 32(5) Margin Scheme"
+    },
+    {
+      "sku": "FG-201",
+      "title": "Archive Japanese Wool Overcoat - Espresso",
+      "category": "Outerwear",
+      "track": "flagship",
+      "status": "available",
+      "p2p_in": 24,
+      "length_in": 44,
+      "condition": "9.5/10",
+      "price_inr": 5499,
+      "photo": "",
+      "purchase_cost_inr": 2200,
+      "gst_scheme": "Rule 32(5) Margin Scheme"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>minmax — Prepaid Drop Catalog</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-row">
+      <div class="brand-group">
+        <h1 id="store-title" class="title">minmax</h1>
+        <p id="shipping-note" class="shipping-note"></p>
+      </div>
+      <label class="toggle">
+        <input id="available-only" type="checkbox">
+        <span>Available Only</span>
+      </label>
+    </div>
+    <nav id="category-filters" class="pills" aria-label="Category filter"></nav>
+    <section id="admin-bar" class="admin-bar" hidden aria-label="Admin drop helper">
+      <div class="admin-actions">
+        <button id="copy-drop-btn" type="button" class="copy-btn">Copy Reddit / WhatsApp Drop Text</button>
+        <span id="copy-status" class="copy-status" role="status" aria-live="polite"></span>
+      </div>
+      <textarea id="drop-preview" class="drop-preview" readonly rows="4" aria-label="Drop text preview" hidden></textarea>
+    </section>
+  </header>
+
+  <main class="container">
+    <p id="status-message" class="status-message" hidden></p>
+    <section id="product-grid" class="grid" aria-label="Catalog items"></section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
