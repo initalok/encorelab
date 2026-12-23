@@ -1,0 +1,2 @@
+sku,purchase_date,source_vendor,purchase_cost_inr,gst_scheme,selling_price_inr,taxable_margin_inr
+SAMPLE-001,2026-12-01,Example Supplier,0,Rule 32(5) Margin Scheme,0,0

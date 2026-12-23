@@ -1,65 +1,94 @@
 {
   "config": {
     "store_name": "minmax",
+    "flagship_name": "Indigo Encore",
     "whatsapp_number": "91XXXXXXXXXX",
     "shipping_note": "Prepaid UPI · Flat ₹65 Pan-India Shipping"
   },
   "items": [
     {
       "sku": "MM-101",
+      "track": "minmax",
       "title": "Uniqlo Heavyweight Oxford Shirt - Blue",
       "category": "Shirts",
-      "track": "minmax",
-      "status": "available",
-      "p2p_in": 22,
+      "era": "Contemporary",
+      "pit_to_pit_in": 22,
       "length_in": 29,
       "condition": "9/10",
       "price_inr": 699,
+      "status": "available",
       "photo": "",
-      "purchase_cost_inr": 260,
-      "gst_scheme": "Rule 32(5) Margin Scheme"
+      "note": "Crisp collar, washed once, ready to wear."
     },
     {
       "sku": "MM-102",
+      "track": "minmax",
       "title": "Carhartt WIP Chore Jacket - Washed Charcoal",
       "category": "Jackets",
-      "track": "minmax",
-      "status": "available",
-      "p2p_in": 23.5,
+      "era": "2010s",
+      "pit_to_pit_in": 23.5,
       "length_in": 28,
       "condition": "8.5/10",
       "price_inr": 1899,
+      "status": "available",
       "photo": "",
-      "purchase_cost_inr": 750,
-      "gst_scheme": "Rule 32(5) Margin Scheme"
+      "note": "Broken-in canvas shell, clean hardware, subtle fade at cuffs."
     },
     {
       "sku": "MM-103",
+      "track": "minmax",
       "title": "Nike Vintage Center Swoosh Tee - Faded Black",
       "category": "Tees",
-      "track": "minmax",
-      "status": "sold",
-      "p2p_in": 21.5,
+      "era": "Late 90s",
+      "pit_to_pit_in": 21.5,
       "length_in": 27.5,
       "condition": "8/10",
       "price_inr": 549,
+      "status": "sold",
       "photo": "",
-      "purchase_cost_inr": 200,
-      "gst_scheme": "Rule 32(5) Margin Scheme"
+      "note": "Natural sun fade, single-stitch hem, soft handfeel."
     },
     {
       "sku": "FG-201",
-      "title": "Archive Japanese Wool Overcoat - Espresso",
-      "category": "Outerwear",
       "track": "flagship",
-      "status": "available",
-      "p2p_in": 24,
+      "title": "Japanese Wool Overcoat - Espresso",
+      "category": "Outerwear",
+      "era": "Late 80s",
+      "pit_to_pit_in": 24,
       "length_in": 44,
       "condition": "9.5/10",
       "price_inr": 5499,
+      "status": "available",
       "photo": "",
-      "purchase_cost_inr": 2200,
-      "gst_scheme": "Rule 32(5) Margin Scheme"
+      "note": "Heavy brushed melton wool with horn buttons and clean cupro lining. Drapes straight from the shoulder."
+    },
+    {
+      "sku": "FG-202",
+      "track": "flagship",
+      "title": "French Moleskin Work Jacket - Deep Indigo",
+      "category": "Workwear",
+      "era": "Mid 70s",
+      "pit_to_pit_in": 22.5,
+      "length_in": 28.5,
+      "condition": "8.5/10",
+      "price_inr": 4299,
+      "status": "available",
+      "photo": "",
+      "note": "Dense cotton moleskin softened by decades of wear. Subtle indigo patina along collar crease and pocket edges."
+    },
+    {
+      "sku": "FG-203",
+      "track": "flagship",
+      "title": "Handwoven Khadi Band-Collar Shirt - Raw Ecru",
+      "category": "Shirting",
+      "era": "1990s Deadstock",
+      "pit_to_pit_in": 21.5,
+      "length_in": 30,
+      "condition": "9/10",
+      "price_inr": 2899,
+      "status": "available",
+      "photo": "",
+      "note": "Slubby hand-spun cotton with mother-of-pearl buttons. Unbleached tone that softens after every cold rinse."
     }
   ]
 }

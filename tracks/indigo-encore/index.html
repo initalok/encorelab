@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" data-mood="alabaster">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Indigo Encore — Flagship Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#archive">Indigo Encore</a>
+
+      <nav class="view-nav" aria-label="Primary">
+        <button id="nav-archive" class="nav-link" type="button" aria-current="page" data-view="archive">Archive</button>
+        <button id="nav-notes" class="nav-link" type="button" data-view="notes">Notes</button>
+      </nav>
+
+      <div class="mood-switch" role="group" aria-label="Palette mood">
+        <button class="mood-btn" type="button" data-mood="alabaster" aria-pressed="true">Alabaster</button>
+        <button class="mood-btn" type="button" data-mood="vat" aria-pressed="false">Vat</button>
+        <button class="mood-btn" type="button" data-mood="stone" aria-pressed="false">Stone</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section id="view-archive" aria-label="Archive">
+      <div class="hero">
+        <p class="hero-kicker">Edition 001</p>
+        <h1 class="hero-tagline">Something old, something new, something bold, something blue.</h1>
+        <p id="shipping-note" class="hero-meta"></p>
+      </div>
+
+      <p id="archive-status" class="status-note" hidden></p>
+      <div id="archive-list" class="edition-list" aria-live="polite"></div>
+    </section>
+
+    <section id="view-notes" hidden aria-label="Notes">
+      <div class="notes-intro">
+        <p class="hero-kicker">Field Notes</p>
+        <h1 class="notes-heading">Pigment, cloth, and quiet repair.</h1>
+      </div>
+
+      <div class="fragments">
+        <article class="fragment">
+          <p class="fragment-num">01</p>
+          <h2 class="fragment-title">On Indigo</h2>
+          <p class="fragment-body">Natural indigo sits on the surface of a cotton yarn rather than inside it. With every rinse and sun-dry, the high points open to lighter sky while the seams keep the memory of the vat.</p>
+        </article>
+
+        <article class="fragment">
+          <p class="fragment-num">02</p>
+          <h2 class="fragment-title">On Hand-Loomed Weight</h2>
+          <p class="fragment-body">Slow tension leaves microscopic slubs across the warp. Those irregularities catch sidelight softly, turning a plain shirt into something that breathes better in its tenth summer than its first.</p>
+        </article>
+
+        <article class="fragment">
+          <p class="fragment-num">03</p>
+          <h2 class="fragment-title">On Provenance</h2>
+          <p class="fragment-body">Every garment in Edition 001 is recorded flat in inches, inspected under daylight, and kept as a single piece. Once it leaves the archive, the measurement line stays only as memory.</p>
+        </article>
+
+        <article class="fragment">
+          <p class="fragment-num">04</p>
+          <h2 class="fragment-title">On Enough</h2>
+          <p class="fragment-body">A quiet wardrobe needs fewer pieces and better cloth. We prefer honest wear over artificial gloss, prepaid commitment over careless returns, and stillness over noise.</p>
+        </article>
+      </div>
+
+      <div class="swatches-section">
+        <p class="hero-kicker">Reference Palette</p>
+        <div id="swatch-grid" class="swatch-grid" role="group" aria-label="Archival color swatches"></div>
+        <p id="swatch-detail" class="swatch-detail" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-link" href="../../">EncoreLab</a>
+    <a class="footer-link" href="../minmax/">Direct Drop (minmax)</a>
+  </footer>
+
+  <dialog id="inspect-modal" class="inspect-modal" aria-labelledby="modal-title">
+    <div class="modal-surface">
+      <div class="modal-top">
+        <span id="modal-sku" class="mono-label"></span>
+        <button id="modal-close" class="close-btn" type="button" aria-label="Close">Close</button>
+      </div>
+
+      <div class="modal-layout">
+        <div id="modal-media" class="modal-media"></div>
+
+        <div class="modal-info">
+          <p id="modal-meta-top" class="mono-label"></p>
+          <h2 id="modal-title" class="modal-title"></h2>
+          <p id="modal-note" class="modal-note"></p>
+
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt>Pit to Pit</dt>
+              <dd id="modal-p2p"></dd>
+            </div>
+            <div class="spec-row">
+              <dt>Length</dt>
+              <dd id="modal-length"></dd>
+            </div>
+            <div class="spec-row">
+              <dt>Condition</dt>
+              <dd id="modal-condition"></dd>
+            </div>
+            <div class="spec-row">
+              <dt>Price</dt>
+              <dd id="modal-price"></dd>
+            </div>
+          </dl>
+
+          <div class="modal-action">
+            <a id="modal-reserve" class="reserve-btn" target="_blank" rel="noopener noreferrer">Reserve via WhatsApp (Prepaid)</a>
+            <span id="modal-sold" class="sold-label" hidden>Reserved / Archived</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

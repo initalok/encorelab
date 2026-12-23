@@ -55,7 +55,7 @@
     const link = buildPublicLink();
     const lines = available.map(
       (item) =>
-        `${item.sku} | ${item.title} | ${item.p2p_in}"×${item.length_in}" | ₹${formatPrice(item.price_inr)} | ${link}#${encodeURIComponent(item.sku)}`
+        `${item.sku} | ${item.title} | ${item.pit_to_pit_in}"×${item.length_in}" | ₹${formatPrice(item.price_inr)} | ${link}#${encodeURIComponent(item.sku)}`
     );
     return lines.join("\n");
   }
@@ -117,7 +117,7 @@
 
     const meta = document.createElement("p");
     meta.className = "meta";
-    meta.textContent = `${item.p2p_in}" × ${item.length_in}" · ${item.condition}`;
+    meta.textContent = `${item.pit_to_pit_in}" × ${item.length_in}" · ${item.condition}`;
 
     const price = document.createElement("p");
     price.className = "price";
